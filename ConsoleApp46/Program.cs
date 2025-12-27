@@ -6,10 +6,14 @@ using System.Threading.Tasks;
 
 namespace ConsoleApp46
 {
-    internal class Program
+   public class Program
     {
         static void Main(string[] args)
         {
+            int age;
+            age = 33;
+            Console.WriteLine(age);
+            Console.ReadLine();
         }
     }
 }
